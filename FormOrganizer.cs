@@ -15,6 +15,9 @@ namespace OlympiadRegistrationApp
         public FormOrganizer()
         {
             InitializeComponent();
+            this.BackColor = Color.FromArgb(240, 248, 255); // AliceBlue
+            this.Font = new Font("Segoe UI", 10F);
+            this.ForeColor = Color.Navy;
         }
 
         private void FormOrganizer_Load(object sender, EventArgs e)
@@ -49,6 +52,18 @@ namespace OlympiadRegistrationApp
             {
                 MessageBox.Show("Ошибка загрузки отчёта: " + ex.Message);
             }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            new FormLogin().Show();
+        }
+
+        private void btnRefreshReports_Click(object sender, EventArgs e)
+        {
+            FormOrganizer_Load(sender, e);
+            MessageBox.Show("Отчёты обновлены!", "Готово");
         }
     }
 }

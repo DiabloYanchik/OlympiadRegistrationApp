@@ -4,6 +4,7 @@ using System.Data.SqlClient;
 using System.Security.Cryptography;
 using System.Text;
 using System.Configuration;
+using System.Windows.Forms;
 
 namespace OlympiadRegistrationApp
 {
@@ -30,7 +31,7 @@ namespace OlympiadRegistrationApp
         // Проверка входа
         public static bool Login(string login, string password)
         {
-            string sql = "SELECT PasswordHash FROM Participants WHERE Login = @login";
+            /*string sql = "SELECT PasswordHash FROM Participants WHERE Login = @login";
             using (SqlConnection conn = GetConnection())
             {
                 SqlCommand cmd = new SqlCommand(sql, conn);
@@ -44,7 +45,26 @@ namespace OlympiadRegistrationApp
                     return CompareByteArrays(storedHash, inputHash);
                 }
             }
-            return false;
+            return false;*/
+
+            string sql = "SELECT PasswordHash FROM Participants WHERE Login = @login";
+
+            using (SqlConnection conn = GetConnection())
+            {
+                SqlCommand cmd = new SqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@login", login);   // ← ЭТО БЫЛО ПОТЕРЯНО!
+
+                conn.Open();
+                var result = cmd.ExecuteScalar();
+
+                if (result == null)
+                    return false; // пользователя нет
+
+                byte[] storedHash = (byte[])result;
+                byte[] inputHash = HashPassword(password);
+
+                return CompareByteArrays(storedHash, inputHash);
+            }
         }
 
         // Сравнение байтовых массивов
@@ -123,6 +143,47 @@ namespace OlympiadRegistrationApp
         public static DataTable GetReport(string viewName)
         {
             return ExecuteQuery($"SELECT * FROM {viewName}");
+        }
+
+        // Проверка, является ли пользователь организатором
+        public static bool IsUserOrganizer(string login)
+        {
+            string sql = "SELECT IsOrganizer FROM Participants WHERE Login = @login";
+            using (SqlConnection conn = GetConnection())
+            {
+                SqlCommand cmd = new SqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@login", login);
+                conn.Open();
+                var result = cmd.ExecuteScalar();
+                return result != null && (bool)result;
+            }
+        }
+
+        // Получение данных текущего участника
+        public static DataRow GetCurrentUserData(string login)
+        {
+            string sql = @"
+        SELECT p.*, 
+               ei.InstitutionName, 
+               n.NominationName 
+        FROM Participants p
+        LEFT JOIN EducationalInstitutions ei ON p.InstitutionID = ei.InstitutionID
+        LEFT JOIN Nominations n ON p.NominationID = n.NominationID
+        WHERE p.Login = @login";
+
+            using (SqlConnection conn = GetConnection())
+            {
+                SqlCommand cmd = new SqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@login", login);   // ← ЭТО ОБЯЗАТЕЛЬНО!
+
+                SqlDataAdapter da = new SqlDataAdapter(cmd);
+                DataTable dt = new DataTable();
+
+                conn.Open();
+                da.Fill(dt);
+
+                return dt.Rows.Count > 0 ? dt.Rows[0] : null;
+            }
         }
     }
 }

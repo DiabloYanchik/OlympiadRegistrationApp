@@ -69,6 +69,12 @@
     <Compile Include="FormOrganizer.Designer.cs">
       <DependentUpon>FormOrganizer.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormParticipantProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormParticipantProfile.Designer.cs">
+      <DependentUpon>FormParticipantProfile.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormRegister.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -85,6 +91,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormOrganizer.resx">
       <DependentUpon>FormOrganizer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormParticipantProfile.resx">
+      <DependentUpon>FormParticipantProfile.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormRegister.resx">
       <DependentUpon>FormRegister.cs</DependentUpon>

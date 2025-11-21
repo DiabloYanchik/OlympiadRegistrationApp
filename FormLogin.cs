@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -15,6 +16,8 @@ namespace OlympiadRegistrationApp
         public FormLogin()
         {
             InitializeComponent();
+            
+
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -22,22 +25,27 @@ namespace OlympiadRegistrationApp
             string login = txtLogin.Text.Trim();
             string password = txtPassword.Text;
 
-            if (string.IsNullOrEmpty(login) || string.IsNullOrEmpty(password))
-            {
-                MessageBox.Show("Заполните все поля!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
+            
+            //version 2
             if (DatabaseHelper.Login(login, password))
             {
-                MessageBox.Show("Вход успешен!", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                new FormOrganizer().Show();
+                if (DatabaseHelper.IsUserOrganizer(login))
+                {
+                    new FormOrganizer().Show();
+                }
+                else
+                {
+                    var profile = new FormParticipantProfile();
+                    profile.CurrentLogin = login;
+                    profile.Show();
+                }
                 this.Hide();
             }
             else
             {
-                MessageBox.Show("Неверный логин или пароль!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Неверный логин или пароль!", "Ошибка");
             }
+            //
         }
         private void btnRegister_Click(object sender, EventArgs e)
         {

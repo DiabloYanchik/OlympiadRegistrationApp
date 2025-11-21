@@ -37,6 +37,8 @@
             this.dgvSupervisors = new System.Windows.Forms.DataGridView();
             this.tabLessThan3 = new System.Windows.Forms.TabPage();
             this.dgvLessThan3 = new System.Windows.Forms.DataGridView();
+            this.btnLogout = new System.Windows.Forms.Button();
+            this.btnRefreshReports = new System.Windows.Forms.Button();
             this.tabControl1.SuspendLayout();
             this.tabByNomination.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvByNomination)).BeginInit();
@@ -154,11 +156,33 @@
             this.dgvLessThan3.Size = new System.Drawing.Size(672, 347);
             this.dgvLessThan3.TabIndex = 0;
             // 
+            // btnLogout
+            // 
+            this.btnLogout.Location = new System.Drawing.Point(662, 415);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(75, 23);
+            this.btnLogout.TabIndex = 1;
+            this.btnLogout.Text = "выйти";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
+            // btnRefreshReports
+            // 
+            this.btnRefreshReports.Location = new System.Drawing.Point(132, 415);
+            this.btnRefreshReports.Name = "btnRefreshReports";
+            this.btnRefreshReports.Size = new System.Drawing.Size(75, 23);
+            this.btnRefreshReports.TabIndex = 2;
+            this.btnRefreshReports.Text = "Обновить отчёты";
+            this.btnRefreshReports.UseVisualStyleBackColor = true;
+            this.btnRefreshReports.Click += new System.EventHandler(this.btnRefreshReports_Click);
+            // 
             // FormOrganizer
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnRefreshReports);
+            this.Controls.Add(this.btnLogout);
             this.Controls.Add(this.tabControl1);
             this.Name = "FormOrganizer";
             this.Text = "FormOrganizer";
@@ -187,5 +211,7 @@
         private System.Windows.Forms.DataGridView dgvByInstitution;
         private System.Windows.Forms.DataGridView dgvSupervisors;
         private System.Windows.Forms.DataGridView dgvLessThan3;
+        private System.Windows.Forms.Button btnLogout;
+        private System.Windows.Forms.Button btnRefreshReports;
     }
 }
