@@ -54,15 +54,15 @@
             // 
             // txtLastName
             // 
-            this.txtLastName.Location = new System.Drawing.Point(118, 48);
+            this.txtLastName.Location = new System.Drawing.Point(107, 22);
             this.txtLastName.Name = "txtLastName";
-            this.txtLastName.Size = new System.Drawing.Size(100, 20);
+            this.txtLastName.Size = new System.Drawing.Size(212, 20);
             this.txtLastName.TabIndex = 1;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(48, 55);
+            this.label1.Location = new System.Drawing.Point(21, 25);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(56, 13);
             this.label1.TabIndex = 0;
@@ -71,7 +71,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(48, 88);
+            this.label2.Location = new System.Drawing.Point(48, 59);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(29, 13);
             this.label2.TabIndex = 2;
@@ -81,7 +81,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(48, 121);
+            this.label3.Location = new System.Drawing.Point(23, 99);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(54, 13);
             this.label3.TabIndex = 3;
@@ -90,7 +90,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(48, 147);
+            this.label4.Location = new System.Drawing.Point(7, 131);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(70, 13);
             this.label4.TabIndex = 4;
@@ -99,7 +99,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(63, 180);
+            this.label5.Location = new System.Drawing.Point(-1, 173);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(78, 13);
             this.label5.TabIndex = 5;
@@ -108,7 +108,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(63, 226);
+            this.label6.Location = new System.Drawing.Point(12, 210);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(65, 13);
             this.label6.TabIndex = 6;
@@ -117,7 +117,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(63, 267);
+            this.label7.Location = new System.Drawing.Point(25, 254);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(52, 13);
             this.label7.TabIndex = 7;
@@ -126,7 +126,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(79, 312);
+            this.label8.Location = new System.Drawing.Point(45, 309);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(32, 13);
             this.label8.TabIndex = 8;
@@ -135,7 +135,7 @@
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(79, 359);
+            this.label9.Location = new System.Drawing.Point(39, 352);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(38, 13);
             this.label9.TabIndex = 9;
@@ -144,7 +144,7 @@
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(57, 403);
+            this.label10.Location = new System.Drawing.Point(32, 390);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(45, 13);
             this.label10.TabIndex = 10;
@@ -160,77 +160,78 @@
             // 
             // txtFirstName
             // 
-            this.txtFirstName.Location = new System.Drawing.Point(118, 85);
+            this.txtFirstName.Location = new System.Drawing.Point(107, 59);
             this.txtFirstName.Name = "txtFirstName";
-            this.txtFirstName.Size = new System.Drawing.Size(100, 20);
+            this.txtFirstName.Size = new System.Drawing.Size(212, 20);
             this.txtFirstName.TabIndex = 12;
             // 
             // txtMiddleName
             // 
-            this.txtMiddleName.Location = new System.Drawing.Point(133, 118);
+            this.txtMiddleName.Location = new System.Drawing.Point(107, 99);
             this.txtMiddleName.Name = "txtMiddleName";
-            this.txtMiddleName.Size = new System.Drawing.Size(100, 20);
+            this.txtMiddleName.Size = new System.Drawing.Size(212, 20);
             this.txtMiddleName.TabIndex = 13;
             // 
             // txtSupervisor
             // 
-            this.txtSupervisor.Location = new System.Drawing.Point(133, 173);
+            this.txtSupervisor.Location = new System.Drawing.Point(107, 170);
             this.txtSupervisor.Name = "txtSupervisor";
-            this.txtSupervisor.Size = new System.Drawing.Size(100, 20);
+            this.txtSupervisor.Size = new System.Drawing.Size(212, 20);
             this.txtSupervisor.TabIndex = 15;
             // 
             // txtPhone
             // 
-            this.txtPhone.Location = new System.Drawing.Point(133, 264);
+            this.txtPhone.Location = new System.Drawing.Point(107, 254);
             this.txtPhone.Name = "txtPhone";
-            this.txtPhone.Size = new System.Drawing.Size(100, 20);
+            this.txtPhone.Size = new System.Drawing.Size(212, 20);
             this.txtPhone.TabIndex = 17;
             // 
             // txtEmail
             // 
-            this.txtEmail.Location = new System.Drawing.Point(133, 309);
+            this.txtEmail.Location = new System.Drawing.Point(107, 306);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(100, 20);
+            this.txtEmail.Size = new System.Drawing.Size(212, 20);
             this.txtEmail.TabIndex = 18;
             // 
             // txtLogin
             // 
-            this.txtLogin.Location = new System.Drawing.Point(133, 352);
+            this.txtLogin.Location = new System.Drawing.Point(107, 349);
             this.txtLogin.Name = "txtLogin";
-            this.txtLogin.Size = new System.Drawing.Size(100, 20);
+            this.txtLogin.Size = new System.Drawing.Size(212, 20);
             this.txtLogin.TabIndex = 19;
             // 
             // txtPassword
             // 
-            this.txtPassword.Location = new System.Drawing.Point(133, 400);
+            this.txtPassword.Location = new System.Drawing.Point(107, 390);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
-            this.txtPassword.Size = new System.Drawing.Size(100, 20);
+            this.txtPassword.Size = new System.Drawing.Size(212, 20);
             this.txtPassword.TabIndex = 20;
             // 
             // cmbInstitution
             // 
             this.cmbInstitution.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbInstitution.FormattingEnabled = true;
-            this.cmbInstitution.Location = new System.Drawing.Point(176, 146);
+            this.cmbInstitution.Location = new System.Drawing.Point(107, 128);
             this.cmbInstitution.Name = "cmbInstitution";
-            this.cmbInstitution.Size = new System.Drawing.Size(121, 21);
+            this.cmbInstitution.Size = new System.Drawing.Size(212, 21);
             this.cmbInstitution.TabIndex = 21;
             // 
             // cmbNomination
             // 
             this.cmbNomination.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbNomination.FormattingEnabled = true;
-            this.cmbNomination.Location = new System.Drawing.Point(167, 226);
+            this.cmbNomination.Location = new System.Drawing.Point(107, 210);
             this.cmbNomination.Name = "cmbNomination";
-            this.cmbNomination.Size = new System.Drawing.Size(121, 21);
+            this.cmbNomination.Size = new System.Drawing.Size(212, 21);
             this.cmbNomination.TabIndex = 22;
             // 
             // btnSave
             // 
-            this.btnSave.Location = new System.Drawing.Point(548, 400);
+            this.btnSave.AutoSize = true;
+            this.btnSave.Location = new System.Drawing.Point(196, 435);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(75, 23);
+            this.btnSave.Size = new System.Drawing.Size(123, 23);
             this.btnSave.TabIndex = 23;
             this.btnSave.Text = "Зарегистрироваться";
             this.btnSave.UseVisualStyleBackColor = true;
@@ -240,7 +241,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(325, 485);
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.cmbNomination);
             this.Controls.Add(this.cmbInstitution);
